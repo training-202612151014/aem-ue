@@ -1,6 +1,0 @@
-mountpoints:
-  /:
-    url: "https://author-p247457-e2429353.adobeaemcloud.com/bin/franklin.delivery/training-202612151014/aem-ue/main"
-    type: "markup"
-    suffix: ".html"
-    
