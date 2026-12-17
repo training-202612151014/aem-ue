@@ -52,6 +52,16 @@ export default function decorate(block) {
     }
   });
 
+  const content = block.querySelector('.content');
+  const ctaParagraph = [...content.querySelectorAll('p')].reverse()
+    .find((p) => p.querySelector('a[href]'));
+  const cta = ctaParagraph?.querySelector('a[href]');
+
+  if (cta) {
+    ctaParagraph.classList.add('button-wrapper');
+    cta.classList.add('button');
+  }
+
   // Add event listeners to the block
   addEventListeners(block);
 }
