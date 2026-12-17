@@ -60,5 +60,15 @@ export default function decorate(block) {
     block.querySelector('picture').classList.add('image-wrapper');
   }
 
+  const content = block.querySelector('.content');
+  const ctaParagraph = [...content.querySelectorAll('p')].reverse()
+    .find((p) => p.querySelector('a[href]'));
+  const cta = ctaParagraph?.querySelector('a[href]');
+
+  if (cta) {
+    ctaParagraph.classList.add('button-wrapper');
+    cta.classList.add('button');
+  }
+
   addEventListeners(block);
 }
